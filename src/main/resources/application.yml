@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: feign-client
+server:
+  port: 9089
+#feign:
+#  client:
+#    config:
+#      default:
+#        loggerLevel: debug
+logging:
+  level:
+    root: INFO
