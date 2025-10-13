@@ -1,1 +1,1 @@
-rootProject.name = "feign-client"
+rootProject.name = "feign-demo"
